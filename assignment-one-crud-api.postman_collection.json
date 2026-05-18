@@ -1,0 +1,154 @@
+{
+  "info": {
+    "_postman_id": "d4672fb2-efff-447e-af2a-b6ee7bfb7ebc",
+    "name": "assignment-one-crud-api",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "28630375"
+  },
+  "item": [
+    {
+      "name": "create-product",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"name\": \"Voltas AC\",\r\n  \"description\": \"Voltas\",\r\n  \"price\": 37000,\r\n  \"category\": \"Electronics\",\r\n  \"inStock\": true\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:4891/api/products",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "4891",
+          "path": [
+            "api",
+            "products"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "show-all-products",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:4891/api/products",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "4891",
+          "path": [
+            "api",
+            "products"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "New Request",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": ""
+        },
+        "url": {
+          "raw": "http://localhost:4891/api/products/6a0b070a8e44dd97e2861dba",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "4891",
+          "path": [
+            "api",
+            "products",
+            "6a0b070a8e44dd97e2861dba"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "update-product",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"price\": \"1000\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:4891/api/products/6a0b070a8e44dd97e2861dba",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "4891",
+          "path": [
+            "api",
+            "products",
+            "6a0b070a8e44dd97e2861dba"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "delete-product",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": ""
+        },
+        "url": {
+          "raw": "http://localhost:4891/api/products/6a0b070a8e44dd97e2861dba",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "4891",
+          "path": [
+            "api",
+            "products",
+            "6a0b070a8e44dd97e2861dba"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
